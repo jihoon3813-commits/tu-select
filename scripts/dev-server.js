@@ -1,5 +1,5 @@
 const http = require('node:http');
-const { ensureDataFiles, handleApi, serveStatic, sendJson } = require('./lib/app');
+const { ensureDataFiles, handleApi, serveStatic, sendJson } = require('../lib/app');
 
 const PORT = Number(process.env.PORT || 8000);
 const HOST = process.env.HOST || '127.0.0.1';
