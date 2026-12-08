@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>티유셀렉트 관리자 | 상담 접수 및 상품 관리</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="admin.css">
+  <script src="admin.js" defer></script>
+</head>
+<body class="admin-body">
+  <header class="mast">
+    <div class="container mast-inner">
+      <div class="admin-brand">
+        <a class="wordmark" href="./" aria-label="티유셀렉트 홈"><b>tu.</b><span>select</span></a>
+        <span class="admin-badge">관리자</span>
+      </div>
+      <div class="admin-head-actions">
+        <a class="pill outlined small" href="./">제휴상품관 보기</a>
+        <button id="logout-btn" class="pill outlined small" type="button" hidden>로그아웃</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container admin-main">
+    <section id="login-view" class="login-card" aria-labelledby="login-title">
+      <p class="eyebrow blue">TU-Select Admin</p>
+      <h1 id="login-title">관리자 로그인</h1>
+      <p class="login-desc">상담 접수 현황 확인 및 제휴상품 관리를 위해 비밀번호를 입력해 주세요.</p>
+      <form id="login-form" class="consult-form">
+        <div class="field">
+          <label for="admin-passcode">관리자 비밀번호</label>
+          <input id="admin-passcode" type="password" placeholder="비밀번호 입력" required autocomplete="current-password">
+        </div>
+        <p class="hint-text">로컬 테스트 기본 비밀번호: <code>admin1234</code></p>
+        <p id="login-error" class="form-error" role="alert" hidden></p>
+        <button type="submit" class="pill primary submit-btn">로그인</button>
+      </form>
+    </section>
+
+    <section id="dashboard-view" hidden>
+      <div class="kpi-grid" id="kpi-grid">
+        <div class="kpi-card"><span>전체 상담 접수</span><strong id="kpi-total">0</strong></div>
+        <div class="kpi-card waiting"><span>접수대기</span><strong id="kpi-waiting">0</strong></div>
+        <div class="kpi-card progress"><span>상담중</span><strong id="kpi-progress">0</strong></div>
+        <div class="kpi-card done"><span>상담완료</span><strong id="kpi-done">0</strong></div>
+        <div class="kpi-card"><span>등록 상품</span><strong id="kpi-products">0</strong></div>
+      </div>
+
+      <div class="admin-tabs" role="tablist">
+        <button type="button" role="tab" aria-selected="true" data-tab="inquiries">상담 접수 관리</button>
+        <button type="button" role="tab" aria-selected="false" data-tab="products">제휴상품 관리</button>
+      </div>
+
+      <section id="tab-inquiries" class="tab-panel">
+        <div class="toolbar">
+          <div class="filters" id="status-filters" role="group" aria-label="상담 상태 필터">
+            <button type="button" data-status="전체" aria-pressed="true">전체</button>
+            <button type="button" data-status="접수대기" aria-pressed="false">접수대기</button>
+            <button type="button" data-status="상담중" aria-pressed="false">상담중</button>
+            <button type="button" data-status="상담완료" aria-pressed="false">상담완료</button>
+            <button type="button" data-status="보류" aria-pressed="false">보류</button>
+          </div>
+          <div class="toolbar-right">
+            <input id="inquiry-search" type="search" placeholder="이름, 연락처, 상품명, 접수번호 검색" aria-label="상담 내역 검색">
+            <button id="export-csv" type="button" class="pill outlined small">CSV 내보내기</button>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table class="admin-table">
+            <thead>
+              <tr>
+                <th>접수번호</th>
+                <th>접수일시</th>
+                <th>희망 상품</th>
+                <th>성함</th>
+                <th>연락처</th>
+                <th>희망 시간</th>
+                <th>상태</th>
+                <th>관리</th>
+              </tr>
+            </thead>
+            <tbody id="inquiry-tbody"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section id="tab-products" class="tab-panel" hidden>
+        <div class="toolbar">
+          <p class="toolbar-note">제휴상품관에 노출되는 상품을 추가하거나 수정할 수 있습니다.</p>
+          <button id="add-product-btn" type="button" class="pill primary small">+ 상품 추가</button>
+        </div>
+        <div class="table-wrap">
+          <table class="admin-table">
+            <thead>
+              <tr>
+                <th>상품</th>
+                <th>카테고리</th>
+                <th>요금 / 조건</th>
+                <th>노출 상태</th>
+                <th>관리</th>
+              </tr>
+            </thead>
+            <tbody id="product-tbody"></tbody>
+          </table>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <dialog id="admin-dialog" aria-labelledby="admin-modal-title">
+    <div id="admin-dialog-body"></div>
+  </dialog>
+</body>
+</html>
