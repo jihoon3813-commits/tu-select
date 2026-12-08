@@ -4,6 +4,7 @@
   "description": "티유셀렉트 제휴상품관 — 상품 탐색, 상담 접수, 관리자 대시보드",
   "main": "server.js",
   "scripts": {
+    "dev": "node server.js",
     "start": "node server.js"
   },
   "engines": {
