@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#faf9f6">
+  <title>장수돌침대 × 리본케어 | 리빙케어</title>
+  <meta name="description" content="부모님을 위한 장수돌침대에 병원 입원 간병과 재택 간병을 함께 담은 리빙케어 전용 패키지. 싱글, 퀸, 트윈 3가지 모델 비교 및 상담 신청.">
+  <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+  <link rel="stylesheet" href="jangsu.css">
+  <script src="jangsu.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">본문으로 이동</a>
+
+  <header class="top">
+    <div class="wrap top-in">
+      <a href="./" class="brand-link" aria-label="리빙케어 홈">
+        <span class="brand" aria-label="리빙케어 — 생활에 돌봄을 더하다.">
+          <strong>리빙<i>케어</i></strong>
+          <small>생활에 돌봄을 더하다.</small>
+        </span>
+      </a>
+      <nav aria-label="상품 메뉴" class="desktop-nav">
+        <a href="#models">모델 비교</a>
+        <a href="#care">간병 지원</a>
+        <a href="#health">건강관리</a>
+        <a href="#faq">자주 묻는 질문</a>
+      </nav>
+      <div class="head-actions">
+        <button type="button" class="head-consult" data-open-consult>
+          <svg aria-hidden="true" viewBox="0 0 24 24" width="17" height="17"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>
+          상담 신청
+        </button>
+        <button type="button" id="hamb-btn" class="hamb" aria-expanded="false" aria-controls="mobile-nav" aria-label="메뉴 열기">
+          <svg id="hamb-icon-open" aria-hidden="true" viewBox="0 0 24 24" width="24" height="24"><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
+          <svg id="hamb-icon-close" aria-hidden="true" viewBox="0 0 24 24" width="24" height="24" hidden><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+        </button>
+      </div>
+    </div>
+    <nav id="mobile-nav" class="mobile-nav" aria-label="모바일 상품 메뉴" hidden>
+      <a href="#models">모델 비교</a>
+      <a href="#care">간병 지원</a>
+      <a href="#health">건강관리</a>
+      <a href="#faq">자주 묻는 질문</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <div class="hero-collab" aria-label="장수돌침대 × 리본케어">
+            <img class="collab-jangsu" src="media/jangsu-logo.png" width="1024" height="294" alt="장수돌침대">
+            <span class="collab-x" aria-hidden="true">×</span>
+            <img class="collab-livon" src="media/livon-logo.png" width="1024" height="309" alt="리본케어">
+          </div>
+          <h1>매일의 쉼에,<br><em>돌봄을 더하다.</em></h1>
+          <p class="hero-intro">부모님을 위한 장수돌침대에<br class="desktop"> 병원 입원 간병과 재택 간병을 함께 담았습니다.</p>
+          <p class="hero-price">
+            <b id="hero-price-label">싱글 월 49,900원</b>
+            <span id="hero-price-sub">60개월 · 간병 최장 7일</span>
+          </p>
+          <a class="button primary" href="#models">세 가지 모델 비교하기</a>
+        </div>
+        <div class="hero-visual">
+          <div class="hero-slides" id="hero-slides">
+            <img src="media/single-wide.webp" width="860" height="536" alt="아일 스타파 싱글 장수돌침대 실제 침실 제품 사진" fetchpriority="high">
+            <img src="media/queen-wide.webp" width="860" height="536" alt="7120Q 퀸 장수돌침대 실제 침실 제품 사진" loading="lazy">
+            <img src="media/twin-wide.webp" width="860" height="536" alt="아일 스타파 트윈 장수돌침대 실제 침실 제품 사진" loading="lazy">
+          </div>
+          <div class="image-control">
+            <div>
+              <span>장수돌침대</span>
+              <b id="hero-model-label">2604S · 싱글</b>
+            </div>
+            <div class="image-tabs" aria-label="첫 화면 제품 사진 선택">
+              <button type="button" data-pick="single" class="on" aria-label="싱글 사진 보기" aria-pressed="true"><i></i></button>
+              <button type="button" data-pick="queen" aria-label="퀸 사진 보기" aria-pressed="false"><i></i></button>
+              <button type="button" data-pick="twin" aria-label="트윈 사진 보기" aria-pressed="false"><i></i></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="overview">
+      <div class="wrap overview-in">
+        <div>
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 20v-8a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v8"/><path d="M4 10V6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v4"/><path d="M12 4v6"/><path d="M2 18h20"/></svg>
+          <p><span>결합 상품</span><b>돌침대 3종 + 멤버십</b></p>
+        </div>
+        <div>
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M11 14h2a2 2 0 1 0 0-4h-3c-.6 0-1.1.2-1.4.6L3 16"/><path d="m7 20 1.6-1.4c.3-.4.8-.6 1.4-.6h4c1.1 0 2.1-.4 2.8-1.2l4.6-4.4a2 2 0 0 0-2.75-2.91l-4.2 3.9"/><path d="m2 15 6 6"/><path d="M19.5 8.5c.7-.7 1.5-1.6 1.5-2.7A2.73 2.73 0 0 0 16 4a2.78 2.78 0 0 0-5 1.8c0 1.2.8 2 1.5 2.8L16 12Z"/></svg>
+          <p><span>간병 이용 장소</span><b>입원 병원 · 자택</b></p>
+        </div>
+        <div>
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/><path d="M8 14h.01"/><path d="M12 14h.01"/><path d="M16 14h.01"/><path d="M8 18h.01"/><path d="M12 18h.01"/><path d="M16 18h.01"/></svg>
+          <p><span>간병 적용 기간</span><b>가입 7~60개월차</b></p>
+        </div>
+      </div>
+    </div>
+
+    <section class="section wrap models" id="models">
+      <div class="section-heading">
+        <div>
+          <p class="kicker">장수돌침대 라인업</p>
+          <h2>우리 집에 맞는 돌침대</h2>
+        </div>
+        <p>침대와 간병 일수를 함께 비교해 보세요. <br>세 모델 모두 60개월 납부 기준입니다.</p>
+      </div>
+
+      <div class="mobile-tabs" aria-label="모델 선택">
+        <button type="button" data-pick="single" class="on" aria-pressed="true">싱글</button>
+        <button type="button" data-pick="queen" aria-pressed="false">퀸</button>
+        <button type="button" data-pick="twin" aria-pressed="false">트윈</button>
+      </div>
+
+      <div class="cards" id="model-cards"></div>
+
+      <details class="compare">
+        <summary>
+          모델별 금액과 간병일수 한눈에 보기
+          <svg aria-hidden="true" viewBox="0 0 24 24" width="19" height="19"><path d="M5 12h14"/><path d="M12 5v14"/></svg>
+        </summary>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>모델</th>
+                <th>월 납부액</th>
+                <th>60개월 총액</th>
+                <th>간병</th>
+              </tr>
+            </thead>
+            <tbody id="compare-tbody"></tbody>
+          </table>
+        </div>
+      </details>
+    </section>
+
+    <section class="care-band" id="care">
+      <div class="wrap care-grid">
+        <figure>
+          <img src="media/home-care.webp" width="920" height="920" alt="집에서 어르신의 손을 잡고 대화하는 돌봄 인력 연출 이미지" loading="lazy">
+        </figure>
+        <div class="care-copy">
+          <p class="kicker">리본케어 전문 간병</p>
+          <h2>병원에서도, <br>집에서도.</h2>
+          <p class="section-intro">돌봄이 필요한 장소에서 전문 간병인을 지원합니다.</p>
+          <div class="care-line">
+            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 6v4"/><path d="M14 14h-4"/><path d="M14 18h-4"/><path d="M14 8h-4"/><path d="M18 12h2a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-9a2 2 0 0 1 2-2h2"/><path d="M18 22V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v18"/></svg>
+            <div>
+              <h3>입원 간병</h3>
+              <p>병원에 입원해 곁에서 돌봐줄 사람이 필요할 때 이용하세요.</p>
+            </div>
+          </div>
+          <div class="care-line">
+            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"/><path d="M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>
+            <div>
+              <h3>재택 간병</h3>
+              <p>집에서 생활하며 돌봄이 필요할 때 자택으로 간병인을 신청하세요.</p>
+            </div>
+          </div>
+          <p class="small-note">지원 한도는 선택한 멤버십 기준이며, 배정 조건은 이용 장소와 일정에 따라 확인해 주세요.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wrap schedule">
+      <div class="section-heading">
+        <div>
+          <p class="kicker">간병 이용 기간</p>
+          <h2>가입 7개월차부터 60개월차까지</h2>
+        </div>
+      </div>
+      <div class="timeline">
+        <div class="wait">
+          <span>가입 1~6개월차</span>
+          <strong>간병 대기</strong>
+        </div>
+        <div class="available">
+          <span>가입 7~60개월차</span>
+          <strong>입원·재택 간병 이용 가능</strong>
+        </div>
+      </div>
+      <p class="small-note">61개월차부터 간병 적용 기간이 종료됩니다. 모델별 최장 지원일수는 7일, 15일, 30일입니다.</p>
+    </section>
+
+    <section class="health-section" id="health">
+      <div class="wrap health-grid">
+        <div>
+          <p class="kicker">세 모델 공통 혜택</p>
+          <h2>평소에도 챙기는 <br>건강관리 3종</h2>
+          <p class="section-intro">건강상담부터 가족 검진, 주요질병 진료 동행까지 리본케어가 함께합니다.</p>
+        </div>
+        <div class="health-rows" id="health-rows"></div>
+      </div>
+    </section>
+
+    <section class="section wrap faq" id="faq">
+      <div>
+        <p class="kicker">이용 안내</p>
+        <h2>자주 묻는 질문</h2>
+      </div>
+      <div id="faq-rows"></div>
+    </section>
+
+    <section class="wrap closing">
+      <div>
+        <p class="kicker">리빙케어 상담</p>
+        <h2>어떤 침대가 맞을지 고민되시나요?</h2>
+        <p>원하는 침대 구성과 간병 혜택을 함께 안내받으세요.</p>
+      </div>
+      <button type="button" class="button primary" data-open-consult="undecided">상품 상담 신청하기</button>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-in">
+      <div>
+        <span class="brand" aria-label="리빙케어 — 생활에 돌봄을 더하다.">
+          <strong>리빙<i>케어</i></strong>
+          <small>생활에 돌봄을 더하다.</small>
+        </span>
+        <p>리빙케어 제휴상품관</p>
+      </div>
+      <div>
+        <a href="./">리빙케어 상품관</a>
+        <a href="https://livoncare.vercel.app/care-plus" target="_blank" rel="noopener">리본케어 서비스 안내</a>
+        <small>제품 사진 출처 · 장수돌침대 공식몰</small>
+      </div>
+    </div>
+  </footer>
+
+  <div class="fixed-bar" id="fixed-bar" hidden>
+    <div>
+      <small id="fixed-sub">싱글 · 간병 최장 7일</small>
+      <strong id="fixed-price">월 49,900원</strong>
+    </div>
+    <button type="button" class="button primary" data-open-consult>상담 신청</button>
+  </div>
+
+  <dialog id="consult-dialog" aria-labelledby="dialog-title">
+    <div class="dialog-body" id="dialog-body"></div>
+  </dialog>
+</body>
+</html>

@@ -3,10 +3,12 @@
   "builds": [
     { "src": "api/handler.js", "use": "@vercel/node" },
     { "src": "index.html", "use": "@vercel/static" },
+    { "src": "jangsu.html", "use": "@vercel/static" },
     { "src": "admin.html", "use": "@vercel/static" },
     { "src": "*.css", "use": "@vercel/static" },
     { "src": "*.js", "use": "@vercel/static" },
-    { "src": "media/**", "use": "@vercel/static" }
+    { "src": "media/**", "use": "@vercel/static" },
+    { "src": "fonts/**", "use": "@vercel/static" }
   ],
   "routes": [
     { "src": "/api/(.*)", "dest": "/api/handler.js?__path=/api/$1" },
