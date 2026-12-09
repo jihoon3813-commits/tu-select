@@ -1,7 +1,7 @@
 const plans = [
-  { id: 'single', size: '싱글', name: '아일 스타파 싱글', model: '2604S', configuration: '호텔형 싱글 단품', photo: 'single-wide', days: 7, monthly: 49900, note: '한 분의 침실에 어울리는 호텔형 싱글 단품입니다.' },
-  { id: 'queen', size: '퀸', name: '7120Q 퀸', model: '7120Q', configuration: '퀸 사이즈 돌침대', photo: 'queen-wide', days: 15, monthly: 79900, note: '한 침대를 넓게 쓰고 싶은 분을 위한 퀸 구성입니다.' },
-  { id: 'twin', size: '트윈', name: '아일 스타파 트윈', model: '2604S', configuration: '호텔형 트윈 구성', photo: 'twin-wide', days: 30, monthly: 109900, note: '한 방에서 각자 잠자리를 쓸 수 있는 트윈 구성입니다.' }
+  { id: 'single', size: '싱글', name: '아일 스타파 싱글', model: '2604S', configuration: '호텔형 싱글 단품', photo: 'single-wide', days: 3, monthly: 49900, note: '한 분의 침실에 어울리는 호텔형 싱글 단품입니다.' },
+  { id: 'queen', size: '퀸', name: '7120Q 퀸', model: '7120Q', configuration: '퀸 사이즈 돌침대', photo: 'queen-wide', days: 6, monthly: 79900, note: '한 침대를 넓게 쓰고 싶은 분을 위한 퀸 구성입니다.' },
+  { id: 'twin', size: '트윈', name: '아일 스타파 트윈', model: '2604S', configuration: '호텔형 트윈 구성', photo: 'twin-wide', days: 9, monthly: 109900, note: '한 방에서 각자 잠자리를 쓸 수 있는 트윈 구성입니다.' }
 ];
 
 const benefits = [
@@ -12,7 +12,7 @@ const benefits = [
 
 const faqs = [
   ['병원에 입원하지 않아도 간병을 이용할 수 있나요?', '네. 병원에 입원했을 때는 입원 간병을, 자택에서 돌봄이 필요할 때는 재택 간병을 신청할 수 있습니다. 실제 이용을 준비할 때 장소와 일정에 따른 배정 조건을 확인해 주세요.'],
-  ['가입 후 언제부터 간병을 이용할 수 있나요?', '가입 1~6개월차는 간병 대기 기간입니다. 병원·재택 간병은 모두 7개월차부터 60개월차까지 이용할 수 있습니다.'],
+  ['가입 후 언제부터 간병을 이용할 수 있나요?', '가입 1~6개월차는 간병 대기 기간입니다. 병원·재택 간병은 모두 7개월차부터 2년간(30개월차까지) 이용할 수 있습니다.'],
   ['월 납부액과 건강관리 서비스는 어떻게 다른가요?', '월 납부액에는 선택한 장수돌침대와 리본케어 멤버십이 함께 포함됩니다. 건강관리 3종은 공통이며 모델에 따라 간병 지원 한도와 월 납부액이 달라집니다.'],
   ['간병을 여러 번 나눠 쓰거나 가족과 나눠 쓸 수 있나요?', '지원 대상, 이용 횟수, 분할 사용과 장소 변경 가능 여부는 가입 시 적용되는 제휴조건을 확인해 주세요. 표기된 일수는 선택한 상품의 최대 지원일수입니다.']
 ];
